@@ -1,0 +1,16 @@
+<UserControl x:Class="LanguageApp.Desktop.Modules.Management.Views.ManagementHubView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <StackPanel>
+        <TextBlock Text="{Binding Title}" Style="{StaticResource PageTitle}"/>
+        <UniformGrid Columns="2">
+            <Button Content="{Binding ProfilesText}" Command="{Binding NavigateProfilesCommand}" Style="{StaticResource PrimaryButton}"/>
+            <Button Content="{Binding LlmText}" Command="{Binding NavigateLlmCommand}" Style="{StaticResource PrimaryButton}"/>
+            <Button Content="{Binding LanguageCatalogText}" Command="{Binding NavigateLanguageCatalogCommand}" Style="{StaticResource PrimaryButton}"/>
+            <Button Content="{Binding MyLanguagesText}" Command="{Binding NavigateMyLanguagesCommand}" Style="{StaticResource PrimaryButton}"/>
+            <Button Content="{Binding ExerciseCatalogText}" Command="{Binding NavigateExerciseCatalogCommand}" Style="{StaticResource PrimaryButton}"/>
+            <Button Content="{Binding MyExercisesText}" Command="{Binding NavigateMyExercisesCommand}" Style="{StaticResource PrimaryButton}"/>
+            <Button Content="{Binding CatalogText}" Command="{Binding NavigateCatalogCommand}" Style="{StaticResource PrimaryButton}"/>
+        </UniformGrid>
+    </StackPanel>
+</UserControl>

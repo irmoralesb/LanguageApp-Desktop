@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="App_Title" xml:space="preserve"><value>LanguageApp</value></data>
+  <data name="Welcome_Title" xml:space="preserve"><value>Welcome to LanguageApp</value></data>
+  <data name="Welcome_Subtitle" xml:space="preserve"><value>Select a profile or create a new one to start learning.</value></data>
+  <data name="Welcome_CreateProfile" xml:space="preserve"><value>Create profile</value></data>
+  <data name="Welcome_ProfileName" xml:space="preserve"><value>Profile name</value></data>
+  <data name="Welcome_Select" xml:space="preserve"><value>Continue</value></data>
+  <data name="Welcome_NoProfiles" xml:space="preserve"><value>No profiles yet. Create your first profile below.</value></data>
+  <data name="Shell_Management" xml:space="preserve"><value>Management</value></data>
+  <data name="Shell_English" xml:space="preserve"><value>English</value></data>
+  <data name="Shell_German" xml:space="preserve"><value>German</value></data>
+  <data name="Shell_SwitchProfile" xml:space="preserve"><value>Switch profile</value></data>
+  <data name="Mgmt_Profiles" xml:space="preserve"><value>Profiles</value></data>
+  <data name="Mgmt_LlmSettings" xml:space="preserve"><value>LLM settings</value></data>
+  <data name="Mgmt_LanguageCatalog" xml:space="preserve"><value>Language catalog</value></data>
+  <data name="Mgmt_MyLanguages" xml:space="preserve"><value>My languages</value></data>
+  <data name="Mgmt_ExerciseCatalog" xml:space="preserve"><value>Exercise catalog</value></data>
+  <data name="Mgmt_MyExercises" xml:space="preserve"><value>My exercises</value></data>
+  <data name="Mgmt_Save" xml:space="preserve"><value>Save</value></data>
+  <data name="Mgmt_Delete" xml:space="preserve"><value>Delete</value></data>
+  <data name="Mgmt_TestConnection" xml:space="preserve"><value>Test connection</value></data>
+  <data name="Mgmt_Provider" xml:space="preserve"><value>Provider</value></data>
+  <data name="Mgmt_ApiUrl" xml:space="preserve"><value>API URL</value></data>
+  <data name="Mgmt_ApiKey" xml:space="preserve"><value>API key</value></data>
+  <data name="Mgmt_Model" xml:space="preserve"><value>Model</value></data>
+  <data name="Mgmt_MaxTokens" xml:space="preserve"><value>Max tokens</value></data>
+  <data name="Mgmt_Temperature" xml:space="preserve"><value>Temperature</value></data>
+  <data name="Mgmt_UiLanguage" xml:space="preserve"><value>UI language</value></data>
+  <data name="Mgmt_Enabled" xml:space="preserve"><value>Enabled</value></data>
+  <data name="Mgmt_Status_Saved" xml:space="preserve"><value>Saved successfully.</value></data>
+  <data name="Mgmt_Status_ConnectionOk" xml:space="preserve"><value>Connection successful.</value></data>
+  <data name="Mgmt_Status_ConnectionFailed" xml:space="preserve"><value>Connection failed.</value></data>
+  <data name="Mgmt_Catalog" xml:space="preserve"><value>Catalog</value></data>
+  <data name="Catalog_Add" xml:space="preserve"><value>Add</value></data>
+  <data name="Catalog_Language" xml:space="preserve"><value>Language</value></data>
+  <data name="Catalog_Verbs" xml:space="preserve"><value>Verbs</value></data>
+  <data name="Catalog_Nouns" xml:space="preserve"><value>Nouns</value></data>
+  <data name="Catalog_Prepositions" xml:space="preserve"><value>Prepositions</value></data>
+  <data name="Catalog_PhrasalVerbs" xml:space="preserve"><value>Phrasal verbs</value></data>
+  <data name="Catalog_Sayings" xml:space="preserve"><value>Sayings</value></data>
+  <data name="Catalog_Idioms" xml:space="preserve"><value>Idioms</value></data>
+  <data name="Catalog_Adjectives" xml:space="preserve"><value>Adjectives</value></data>
+  <data name="Catalog_Adverbs" xml:space="preserve"><value>Adverbs</value></data>
+  <data name="Catalog_Collocations" xml:space="preserve"><value>Collocations</value></data>
+  <data name="Catalog_Contractions" xml:space="preserve"><value>Contractions</value></data>
+  <data name="Catalog_PersonalDictionary" xml:space="preserve"><value>Personal dictionary</value></data>
+  <data name="English_ExerciseHub" xml:space="preserve"><value>English exercises</value></data>
+  <data name="English_Start" xml:space="preserve"><value>Start</value></data>
+  <data name="English_Submit" xml:space="preserve"><value>Submit answer</value></data>
+  <data name="English_NewExercise" xml:space="preserve"><value>New exercise</value></data>
+  <data name="English_YourAnswer" xml:space="preserve"><value>Your answer</value></data>
+  <data name="English_Placeholder_Title" xml:space="preserve"><value>Coming soon</value></data>
+  <data name="English_Placeholder_Message" xml:space="preserve"><value>This exercise will be available in a future release.</value></data>
+  <data name="Exercise_Prepositions" xml:space="preserve"><value>Prepositions</value></data>
+  <data name="Exercise_Prepositions_Desc" xml:space="preserve"><value>Practice prepositions with AI-generated sentences.</value></data>
+  <data name="Exercise_PhrasalVerbs" xml:space="preserve"><value>Phrasal verbs</value></data>
+  <data name="Exercise_PhrasalVerbs_Desc" xml:space="preserve"><value>Practice phrasal verbs in context.</value></data>
+  <data name="Exercise_ChatPractice" xml:space="preserve"><value>Chat practice</value></data>
+  <data name="Exercise_ChatPractice_Desc" xml:space="preserve"><value>Conversational practice with AI.</value></data>
+  <data name="Exercise_Expressions" xml:space="preserve"><value>Expressions</value></data>
+  <data name="Exercise_Expressions_Desc" xml:space="preserve"><value>Idioms and collocations.</value></data>
+  <data name="Exercise_ConfusableWords" xml:space="preserve"><value>Confusable words</value></data>
+  <data name="Exercise_ConfusableWords_Desc" xml:space="preserve"><value>Distinguish easily confused words.</value></data>
+  <data name="Exercise_NaturalRewrite" xml:space="preserve"><value>Natural rewrite</value></data>
+  <data name="Exercise_NaturalRewrite_Desc" xml:space="preserve"><value>Rewrite sentences more naturally.</value></data>
+  <data name="Exercise_RegisterSwitch" xml:space="preserve"><value>Register switch</value></data>
+  <data name="Exercise_RegisterSwitch_Desc" xml:space="preserve"><value>Switch between formal and informal register.</value></data>
+  <data name="Error_Generic" xml:space="preserve"><value>An error occurred. Please try again.</value></data>
+  <data name="Loading" xml:space="preserve"><value>Loading...</value></data>
+</root>

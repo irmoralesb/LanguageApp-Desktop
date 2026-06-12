@@ -1,0 +1,20 @@
+<UserControl x:Class="LanguageApp.Desktop.Modules.Management.Views.CatalogHubView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <StackPanel>
+        <TextBlock Text="{Binding Title}" Style="{StaticResource PageTitle}"/>
+        <UniformGrid Columns="2">
+            <Button Content="{Binding VerbsText}" Command="{Binding NavigateVerbsCommand}" Style="{StaticResource PrimaryButton}"/>
+            <Button Content="{Binding NounsText}" Command="{Binding NavigateNounsCommand}" Style="{StaticResource PrimaryButton}"/>
+            <Button Content="{Binding PrepositionsText}" Command="{Binding NavigatePrepositionsCommand}" Style="{StaticResource PrimaryButton}"/>
+            <Button Content="{Binding PhrasalVerbsText}" Command="{Binding NavigatePhrasalVerbsCommand}" Style="{StaticResource PrimaryButton}"/>
+            <Button Content="{Binding SayingsText}" Command="{Binding NavigateSayingsCommand}" Style="{StaticResource PrimaryButton}"/>
+            <Button Content="{Binding IdiomsText}" Command="{Binding NavigateIdiomsCommand}" Style="{StaticResource PrimaryButton}"/>
+            <Button Content="{Binding AdjectivesText}" Command="{Binding NavigateAdjectivesCommand}" Style="{StaticResource PrimaryButton}"/>
+            <Button Content="{Binding AdverbsText}" Command="{Binding NavigateAdverbsCommand}" Style="{StaticResource PrimaryButton}"/>
+            <Button Content="{Binding CollocationsText}" Command="{Binding NavigateCollocationsCommand}" Style="{StaticResource PrimaryButton}"/>
+            <Button Content="{Binding ContractionsText}" Command="{Binding NavigateContractionsCommand}" Style="{StaticResource PrimaryButton}"/>
+            <Button Content="{Binding PersonalDictionaryText}" Command="{Binding NavigatePersonalDictionaryCommand}" Style="{StaticResource PrimaryButton}"/>
+        </UniformGrid>
+    </StackPanel>
+</UserControl>
